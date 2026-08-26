@@ -1,4 +1,4 @@
-#Waveform Plotter
+## Waveform Plotter
 
 A Python-based **Dynamic CSV Waveform Analyzer and Real-Time LiveData Plotter** designed for waveform visualization, signal analysis, serial/USB data acquisition, suspicious-sample detection, and CSV data export.
 
